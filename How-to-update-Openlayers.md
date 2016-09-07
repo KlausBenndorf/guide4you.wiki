@@ -9,4 +9,4 @@ As guide4you uses a custom version of the selectinteraction you have to choices 
 7. `git checkout -b g4u3_&lt;tag&gt;`
 8. `make distribute` (use cygwin if under windows)
 9. add, commit & push
-10. insert "github:KlausBenndorf/ol3#g4u3_&lt;tag&gt;" in the package.json
+10. set the dependency `"openlayers"` to `"github:KlausBenndorf/ol3#g4u3_&lt;tag&gt;"` in the package.json of guide4you
