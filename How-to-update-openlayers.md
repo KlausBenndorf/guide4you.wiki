@@ -4,7 +4,7 @@ As guide4you uses a custom version of the selectinteraction you have to choices 
 2. Configure https://github.com/openlayers/ol3 as a remote named openlayers: `git remote add openlayers https://github.com/openlayers/ol3`
 3. `git checkout g4u3`
 4. `git fetch openlayers`
-5. `git rebase tags/<tag>` (substitute \<tag\> for the version you want. i.e. v3.17.1)
+5. `git rebase tags/<tag>` (substitute `<tag>` for the version you want. i.e. v3.17.1)
 6. Check if everything worked out fine: `make check`
 7. `git checkout -b g4u3_<tag>`
 8. `make distribute` (use cygwin if under windows)
