@@ -5,9 +5,9 @@ As guide4you uses a custom version of the selectinteraction you have to choices 
 1. `git checkout g4u3`
 1. `git fetch openlayers`
 1. `git rebase tags/<tag>` (substitute `<tag>` for the version you want. i.e. `v3.17.1`)
-1. Check if everything worked out fine: `make check`
+1. Check if everything worked out fine: `make clean && make check`
 1. Commit all fixes.
 1. `git checkout -b g4u3_<tag>`
-1. `make distribute` (use cygwin if under windows)
+1. `make clean && make distribute` (use cygwin if under windows)
 1. add, commit & push
 1. set the dependency `"openlayers"` to `"github:KlausBenndorf/ol3#g4u3_<tag>"` in the package.json of guide4you
