@@ -145,6 +145,7 @@ use `g4u.createMap` instead of `createG4U`
 
 ### npm run linkRepos
 
+remove all local repositories from the linkRepos script
 with rights to create symlinks
 	
 ### test everything
