@@ -139,6 +139,10 @@ take care that all loaders are use with the postfix -loader.
 the mustache-eval-loader and to-json-file-loader can be used without the guide4you-builder prefix.
 import paths relative to the base folder can be used like this: 'src/something.js'.
 
+### html
+
+use `g4u.createMap` instead of `createG4U`
+
 ### npm run linkRepos
 
 with rights to create symlinks
