@@ -18,7 +18,7 @@ move guide4you-proxy to devDependencies
 	
 update used versions in dependencies & devDependencies
 	
-add http-server, copy-webpack-plugin, html-webpack-include-assets-plugin and html-webpack-plugin to devDependencies
+add http-server to devDependencies
 	
 devDependencies should look something like this:
 
@@ -37,10 +37,7 @@ devDependencies should look something like this:
 		"selenium-webdriver": "3.4.0",
 		"standard": "10.0.2",
 		"wait-on": "2.0.2",
-		"http-server": "^0.10.0",
-		"copy-webpack-plugin": "^4.0.1",
-		"html-webpack-include-assets-plugin": "0.0.5",
-		"html-webpack-plugin": "2.28.0"
+		"http-server": "^0.10.0"
 	}
 	
 npm install in the background (after rm -rf completed)
