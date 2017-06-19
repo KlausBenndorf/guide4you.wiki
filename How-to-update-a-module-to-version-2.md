@@ -118,11 +118,11 @@ install them with -D
 	
 ### entry.js
 
-	import { createMapInternal } from 'guide4you/src/main'
-
-instead of
+Replace
 
 	import { createG4UInternal } from 'guide4you/src/main'
+by
+	import { createMapInternal } from 'guide4you/src/main'
 	
 instead of assigning a method createG4U to the window object:
 
