@@ -94,9 +94,9 @@ the mustacheEvalLoader is now configured like this:
 	  etc
 	})
 	
-the entry is now called 'g4u' instead of 'lib/g4u.js'
+the module.export's entry property now has a property named 'g4u' - that's what used to be called 'lib/g4u.js'
 	
-the alias for the lessConfig is now 'lessConfig' instead of 'lessConfig.less'
+the alias for the the less configuration that used to be 'lessConfig.less' is now called 'lessConfig' 
 	
 new plugins:
 
