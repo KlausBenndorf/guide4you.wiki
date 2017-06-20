@@ -146,9 +146,9 @@ move contents of selenium/ and unit-tests/ to the parent folder. If you want to 
 	
 ### source files
 
-take care that all loaders use the postfix `-loader`.
-the mustache-eval-loader and to-json-file-loader can be used without the guide4you-builder prefix.
-import paths relative to the base folder can be used like this: 'src/something.js'.
+* take care that all loaders use the postfix `-loader`.
+* the mustache-eval-loader and to-json-file-loader can be used without the guide4you-builder prefix but don't forget to put a '~' in front of their name
+* import paths relative to the base folder can be used like this: 'src/something.js'.
 
 ### html
 
