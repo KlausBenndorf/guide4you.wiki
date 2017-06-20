@@ -23,24 +23,22 @@ add http-server to devDependencies
 devDependencies should look something like this:
 
 	"devDependencies": {
-		"guide4you": "2.0.*",
-		"jquery": "3.2.1",
-		"openlayers": "github:KlausBenndorf/ol3#g4u3_v4.1.0",
 		"concurrently": "^3.4.0",
+		"copy-webpack-plugin": "^4.0.1",
 		"esdoc": "0.5.2",
 		"guide4you": "2.0.*",
 		"guide4you-builder": "2.0.*",
 		"guide4you-proxy": "github:KlausBenndorf/guide4you-proxy#v1.0.0",
+		"html-webpack-include-assets-plugin": "0.0.5",
+		"html-webpack-plugin": "2.28.0",
 		"http-server": "^0.10.0",
+		"jquery": "3.2.1",
 		"mocha": "3.4.2",
+		"openlayers": "github:KlausBenndorf/ol3#g4u3_v4.1.0",
 		"phantomjs-prebuilt": "2.1.14",
 		"selenium-webdriver": "3.4.0",
 		"standard": "10.0.2",
-		"wait-on": "2.0.2",
-		"http-server": "^0.10.0",
-		"html-webpack-include-assets-plugin": "0.0.5",
-		"html-webpack-plugin": "2.28.0",
-		"copy-webpack-plugin": "^4.0.1"
+		"wait-on": "2.0.2"
 	}
 	
 npm install in the background (after rm -rf completed)
