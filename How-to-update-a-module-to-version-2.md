@@ -6,14 +6,20 @@ if you choose so, add folders in conf with the names build and dist. move the en
 
 ### package.json:
 
-add guide4you, jquery, openlayers and any guide4you modules as peerDependencies and devDependencies, remove them as dependencies
+add guide4you, jquery, openlayers and any guide4you modules as peerDependencies **and** devDependencies, remove them as dependencies
+	
+	"devDependencies": {
+		"guide4you": "2.0.*",
+		"jquery": "3.2.1",
+		"openlayers": "github:KlausBenndorf/ol3#g4u3_v4.1.0"
+	}
 	
 	"peerDependencies": {
 		"guide4you": "2.0.*",
 		"jquery": "3.2.1",
 		"openlayers": "github:KlausBenndorf/ol3#g4u3_v4.1.0"
 	}
-	
+
 move guide4you-proxy to devDependencies
 	
 update used versions in dependencies & devDependencies
