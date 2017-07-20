@@ -6,7 +6,7 @@ if you choose so, add folders in conf with the names build and dist. move the en
 
 ### package.json:
 
-add guide4you, jquery, openlayers and any guide4you modules as peerDependencies **and** devDependencies, remove them as dependencies
+add `guide4you`, `jquery`, `openlayers` and any `guide4you` modules as `peerDependencies` **and** `devDependencies`, remove them as dependencies
 	
 	"devDependencies": {
 		"guide4you": "2.0.*",
@@ -20,13 +20,13 @@ add guide4you, jquery, openlayers and any guide4you modules as peerDependencies 
 		"openlayers": "github:KlausBenndorf/ol3#g4u3_v4.1.0"
 	}
 
-move guide4you-proxy to devDependencies
+move `guide4you-proxy` to `devDependencies`
 	
-update used versions in dependencies & devDependencies
+update used versions in `dependencies` and `devDependencies`
 	
-add http-server to devDependencies
+add `http-server` to `devDependencies`
 	
-devDependencies should look something like this:
+`devDependencies` should look something like this:
 
 	"devDependencies": {
 		"concurrently": "^3.4.0",
@@ -47,7 +47,7 @@ devDependencies should look something like this:
 		"wait-on": "2.0.2"
 	}
 	
-npm install in the background (after rm -rf completed)
+`npm install` in the background (after `rm -rf` completed)
 	
 update scripts to something like this (take care of proper paths):
 	
@@ -91,16 +91,16 @@ the following requires are needed:
 	const HtmlWebpackIncludeAssetsPlugin = require('html-webpack-include-assets-plugin')
 	const CopyWebpackPlugin = require('copy-webpack-plugin')
 	
-the mustacheEvalLoader is now configured like this:
+the `mustacheEvalLoader` is now configured like this:
 
 	mustacheEvalLoader.setTemplateVars({
 	  pageTitle: '...',
 	  etc
 	})
 	
-the module.export's entry property now has a property named 'g4u' - that's what used to be called 'lib/g4u.js'
+the `module.export`'s entry property now has a property named `g4u` - that's what used to be called `lib/g4u.js`
 	
-the alias for the the less configuration that used to be 'lessConfig.less' is now called 'lessConfig' 
+the alias for the the less configuration that used to be `lessConfig.less` is now called `lessConfig`
 	
 new plugins:
 
@@ -125,7 +125,9 @@ install them with -D
 Replace
 
 	import { createG4UInternal } from 'guide4you/src/main'
+
 by
+
 	import { createMapInternal } from 'guide4you/src/main'
 	
 instead of assigning a method createG4U to the window object:
@@ -138,17 +140,17 @@ and
 	
 ### .gitignore
 
-remove everything related to the tests folder from the .gitignore.
+remove everything related to the tests folder from the `.gitignore`.
 	
 ### tests
 
-move contents of selenium/ and unit-tests/ to the parent folder. If you want to use unit-tests, just create *_spec.js files in the tests folder and don't use selenium but a unit test framework (maybe chai). These files will be run with mocha.
+move contents of `selenium/` and `unit-tests/` to the parent folder. If you want to use unit-tests, just create `*_spec.js` files in the tests folder and don't use selenium but a unit test framework (maybe chai). These files will be run with mocha.
 	
 ### source files
 
 * make sure that all loaders have a `-loader` postfix.
-* the mustache-eval-loader and to-json-file-loader can be used without the guide4you-builder prefix but inside of less files don't forget to put a '~' in front of their name.
-* import paths relative to the base folder can be used like this: 'src/something.js'.
+* the `mustache-eval-loader` and `to-json-file-loader` can be used without the `guide4you-builder` prefix but inside of less files don't forget to put a `~` in front of their name.
+* import paths relative to the base folder can be used like this: `src/something.js`.
 
 ### html
 
