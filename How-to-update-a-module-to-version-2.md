@@ -137,7 +137,17 @@ instead of assigning a method createG4U to the window object:
 and
 
 	export * from 'guide4you/src/exports'
-	
+
+Note that using modules has also changed with most recent version of guide4you. In order to have access to `someModule` please use something along the lines of
+
+```
+registerModule(new someModule())
+
+export function createMap (target, clientConf = defaultClientConf, layerConf = defaultLayerConf) {
+  return createMapInternal(target, clientConf, layerConf)
+}
+```
+
 ### .gitignore
 
 remove everything related to the tests folder from the `.gitignore`.
