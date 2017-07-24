@@ -1,5 +1,7 @@
 if necessary, first follow the steps of [[How to update a module to version 2.0]], then these instructions:
 
+make sure that `package.json` contains approriate version numbers (for example guide4you 2.1).
+
 use the `registerModules` function in all `entry.js` files instead of the modules: [] array.
 
 See https://github.com/KlausBenndorf/guide4you-module-urlapi/blob/master/conf/build/entry.js
