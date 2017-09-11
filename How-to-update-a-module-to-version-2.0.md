@@ -1,4 +1,4 @@
-in the beginning you need to decide if the package needs a distributable version. This might not be neccessary.
+in the beginning you need to decide if the package needs a distributable version. This might not be neccessary. But if you have tests it is.
 
 if you choose so, add folders in conf with the names build and dist. move the entry.js and webpack.js to the build folder and create new ones in the dist folder. Use maybe guide4you-module-urlapi as a template. Take care to update all paths.
 
