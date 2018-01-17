@@ -12,10 +12,6 @@ Der Kartenclient bietet folgende '''Kernfeatures:'''
 
 Ebenfalls bieten wir eine speziell auf den Kartenclient abgestimmte [[Guide4you Server Online Hilfe|Serverkomponente]] an.
 
-'''Demos''' sind hier zu finden:
-* [http://mapper.benndorf.de/GUIDE4YOUdemo/koeln/client/client.html NetCologne]
-* [http://mapper.benndorf.de/GUIDE4YOUdemo/siegburg/client.html Siegburg]
-
 == Konfiguration ==
 
 Zunächst werden Konzepte dargestellt, die in den den Konfigurationsdateien wiederholt verwendet werden. Dann wird die Layer-Konfiguration behandelt und hiernach die Konfiguration der Software selbst.
