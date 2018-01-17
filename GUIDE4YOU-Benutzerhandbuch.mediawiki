@@ -1122,5 +1122,3 @@ Mit <code>map.get("layerConfig") -&gt; Object</code> kann die Layerkonfiguration
  // -> wähle ein Feature aus 
  api.selectFeature().done(function (feature) { console.log(feature.getGeometry().getCoordinates()); })
  // -> wähle ein Feature aus
-
- [[Kategorie:G4U]][[Kategorie:Hilfe]][[Kategorie:Produkte]]
