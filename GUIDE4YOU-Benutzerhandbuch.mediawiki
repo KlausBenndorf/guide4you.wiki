@@ -264,6 +264,8 @@ Mit Hilfe der Layerkonfigurationsdatei konfigurieren Sie die in der Karte zur Ve
 
 Abweichend hiervon haben die <code>queryLayers</code> zus&auml;tzlich eine Option <code>apiKey</code> und '''keine''' ID.
 
+Vollständige Übersicht über alle Layertypen: [https://klausbenndorf.github.io/guide4you/typedef/index.html#static-typedef-AnyLayerConfig AnyLayerConfig].
+
 ==== Angabe einer ID – "id" ====
 
 Die IDs der Layer sind in der Beispielkonfiguration Zahlen, nicht-leere Zeichenfolgen wären jedoch ebenfalls möglich. Beispiele:
@@ -465,7 +467,7 @@ Beispiel:
  	"en": "Information"
  }
  
-Vollständige Parameterübersicht: [http://localhost/guide4you/docs/typedef/index.html#static-typedef-g4uControlOptions Control-Konfiguration]
+Vollständige Parameterübersicht: [https://klausbenndorf.github.io/guide4you/typedef/index.html#static-typedef-g4uControlOptions Control-Konfiguration]
 
 ===== Container =====
 
