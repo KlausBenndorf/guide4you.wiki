@@ -10,8 +10,8 @@ As guide4you uses a custom version of the selectinteraction you have to choices 
 1. Commit all fixes. Do not commit dist folder.
 1. `git push --force`
 1. `git checkout -b g4u3_<tag>`
-1. `make clean && make distribute` (use cygwin if under windows)
-1. add, commit & push
+1. `rm -rf dist/ && npm run dist` (before v5.0.0: `make clean && make distribute` (use cygwin if under windows))
+1. `git add dist/ && git commit -m 'updated to <tag>' && git push -u origin g4u3_<tag>`
 1. set the dependency `"openlayers"` to `"github:KlausBenndorf/ol3#g4u3_<tag>"` in the package.json of guide4you
 
 if you want to use the new version in an linked repo, unlink repos, `npm install github:KlausBenndorf/ol3#g4u3_<tag>`, link repos
