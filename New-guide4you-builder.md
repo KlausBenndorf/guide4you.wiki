@@ -44,3 +44,5 @@ or this:
 See also:
 ---------
 
+A commit that moves a module to the new guide4you + guide4you-builder:  
+https://github.com/KlausBenndorf/guide4you-module-search/pull/112/commits/b700a82327741cdc76f664a05e52d3a9850d3ad8
