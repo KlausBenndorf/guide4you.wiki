@@ -1,3 +1,14 @@
+Preparations:
+-------------
+
+* `lessConfig` is now `config.less` (search & replace in less files)
+* .png, .jpeg, .jpg, .svg files are now loaded automatically into the `images` folder. Subdirectories in the output are now longer possible. (`import 'file-loader?name=images/doc/[name].[ext]!../../images/doc/layerselector-en.png'` becomes `import '../../images/doc/layerselector-en.png'`)
+* .svg files are loaded with mustache-laoder automatically (no need to add in the import anymore)
+* inside webpack or mustache configs instead of `key: {prod: val1, dev: val2}` use `key: developing ? val2 : val2` (see below)
+
+Webpack config files:
+---------------------
+
 The guide4you-builder provides 7 different webpack configuration files which can be combined to create all needed config files.
 
 You need a config that defines an entry path, an output path, an alias for config.less and a HtmlWebpackPlugin.
@@ -19,6 +30,7 @@ dev version: `webpackMerge.smart(commonConfig, require('guide4you-builder/webpac
 prod version: `webpackMerge.smart(commonConfig, require('guide4you-builder/webpack.build'), require('guide4you-builder/webpack.prod'))`
 
 Running the build script:
+-------------------------
 
 To run this configs it is recommended to create scripts in the package.json like this:  
 `"prod:myconfig": "rimraf build/myconfig/* && g4u-build -c conf/myconfig/webpack.prod.js"`
