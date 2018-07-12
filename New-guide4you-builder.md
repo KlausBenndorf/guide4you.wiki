@@ -5,6 +5,8 @@ Preparations:
 * .png, .jpeg, .jpg, .svg files are now loaded automatically into the `images` folder. Subdirectories in the output are now longer possible. (`import 'file-loader?name=images/doc/[name].[ext]!../../images/doc/layerselector-en.png'` becomes `import '../../images/doc/layerselector-en.png'`)
 * .svg files are loaded with mustache-laoder automatically (no need to add in the import anymore)
 * inside webpack or mustache configs instead of `key: {prod: val1, dev: val2}` use `key: developing ? val2 : val2` (see below)
+* Use g4u-grab on demand instead of g4u-link
+* Add `"import/no-webpack-loader-syntax": "off"` to `rules` in `.eslintrc`
 
 Webpack config files:
 ---------------------
@@ -38,3 +40,7 @@ or this:
 `"dev:myconfig": "cross-env-shell DEVELOPMENT=true g4u-build -c conf/myconfig/webpack.dev.js"`
 
 `rimraf` is a module that does a `rm -rf` and `cross-env-shell` starts a subshell that sets an evireonment variable. Both are for cross-platform compatibility and are included with guide4you-builder.
+
+See also:
+---------
+
