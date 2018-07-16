@@ -7,6 +7,8 @@ Preparations:
 * inside webpack or mustache configs instead of `key: {prod: val1, dev: val2}` use `key: developing ? val2 : val2` (see below)
 * Use g4u-grab on demand instead of g4u-link
 * Add `"import/no-webpack-loader-syntax": "off"` to `rules` in `.eslintrc`
+* Use packages `eslint-config-standard`, `esdoc-standard-plugin` and `eslint` instead of `standard`
+* Use `guide4you-builder` >= 3.2.4, `guide4you` >= 3.0.1, `openlayers` = `github:KlausBenndorf/ol3#g4u3_v5.0.2`
 
 Webpack config files:
 ---------------------
