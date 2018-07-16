@@ -6,3 +6,4 @@ Read how to
   * [2.0.*](How-to-update-a-module-to-version-2.0)
   * [2.1.*](How-to-update-a-module-to-version-2.1)
 * [update openlayers](How-to-update-openlayers)
+* [Using the new builder](New-guide4you-builder)
