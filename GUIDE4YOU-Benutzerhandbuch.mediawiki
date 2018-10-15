@@ -1,4 +1,4 @@
-'''GUIDE4YOU''' ist ein [http://www.openlayers.org OpenLayers 4]-basierter Kartenclient.
+'''GUIDE4YOU''' ist ein [http://www.openlayers.org OpenLayers 5]-basierter Kartenclient.
 
 Der Kartenclient bietet folgende '''Kernfeatures:'''
 * Responsive Design
