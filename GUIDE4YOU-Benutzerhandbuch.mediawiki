@@ -1,3 +1,5 @@
+'''Even if this documentation is mostly correct, it is outdated'''
+
 '''GUIDE4YOU''' ist ein [http://www.openlayers.org OpenLayers 5]-basierter Kartenclient.
 
 Der Kartenclient bietet folgende '''Kernfeatures:'''
