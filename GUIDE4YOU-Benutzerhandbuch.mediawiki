@@ -1,4 +1,4 @@
-'''Even if this documentation is mostly correct, it is outdated'''
+'''Even if this documentation is mostly correct, it is outdated and many features are missing.'''
 
 '''GUIDE4YOU''' ist ein [http://www.openlayers.org OpenLayers 5]-basierter Kartenclient.
 
