@@ -5,9 +5,9 @@ cancels current interaction (for example drawing a geometry)
 draw geometry on map.  
 type can be `'Point'`, `'LineString'`, `'Polygon'`, `'Circle'` or `'Box'`.  
 options is a javascript object can have the following properties:
-* `srId`: If set the resulting coordinates will be transformed to this projection. Should be a common identifier (i.e. `'EPSG:4326'`. Defaults to map projection.
+* `srId`: If set the resulting coordinates will be transformed to this projection. Should be a common identifier (i.e. `'EPSG:4326'`). Defaults to map projection.
 * `format`: Can be `'wkt'` or `'array'`. Determines the output format of the geometry.
-* `style`: Can be a style or styleId referring to style configured in the client config. Defaults to '#drawStyle'
+* `style`: Can be a style or styleId referring to style configured in the client config. Defaults to `'#drawStyle'`
 * `cssCursor`: Set a css cursor. See https://developer.mozilla.org/en-US/docs/Web/CSS/cursor for possible values. Defaults to `'crosshair'`
 * `cursorRadius`: If set to value > 0, a circle under the mouse pointer is shown. Default to 0.
 * `showCircleRadius`: If set to true a line showing the length of the drawn circle is shown. Defaults to false.
