@@ -1,7 +1,7 @@
 ### `map.api.cancelInteractions()`
 cancels current interaction (for example drawing a geometry)
 
-### `map.api.geometry.draw(type, options)`  
+### `map.api.geometry.draw(type, options)`
 draw geometry on map.  
 type can be `'Point'`, `'LineString'`, `'Polygon'`, `'Circle'` or `'Box'`.  
 options is a javascript object can have the following properties:
@@ -16,32 +16,43 @@ returns promise with the drawn data or `null` if the interaction has been cancel
 example:  
 `map.api.geometry.draw('Point', { srId: 'EPSG:4326' }).then(function (wkt) { console.log(wkt) })`
 
-// gibt id zurück, die zum wieder löschen verwendet werden kann
-map.api.geometry.show(wkt)
+### `map.api.geometry.show(wkt)`
+Shows a geometry on the map. wkt should be a wkt string.  
+Returns id that can be used to remove the geometry from the map.
 
-// löscht geometry mit id
-map.api.geometry.hide(wkt)
+### `map.api.geometry.hide(id)`
+Removes geometry with id
 
-// zeige Druckrahmen. Bekommt Extent in Kartenkoordinaten. Extent sollte
-Array mit 4 Elementen sein [minx, miny, maxx, maxy]
-map.api.printToScale.showFrame(extent)
+### `map.api.printToScale.showFrame(extent)
+show Frame for printing to scale. `extent` should be an array with 4 elements [minx, miny, maxx, maxy].  
+Frame is draggable.
 
-// Gib Extent des aktuellen Druckrahmens zurück
-map.api.printToScale.getFrame()
+### `map.api.printToScale.getFrame()`
+Return current extent of frame
 
-// verstecke druckrahmen wieder (alternativ: map.api.cancelInteractions())
-map.api.printToScale.hideFrame()
+### `map.api.printToScale.hideFrame()`
+Hide frame (alternatively: map.api.cancelInteractions())
 
-// gebe eine Geometrie an ALKISBuch
-map.api.alkisBuch.selectGeometry(wkt)
+### `map.api.alkisBuch.selectByGeometry(wkt)`
+Select a geometry in alkisBuch (not available in public guide4you)
 
-// sonst gibt es (bisher) noch:
-map.api.view.getExtent()
-map.api.view.fitExtent(extent)
+### `map.api.view.getExtent()`
+Returns extent of the current view
 
-map.api.move.toExtent(extent)
-map.api.move.toPoint(point)
+### `map.api.view.fitExtent(extent)`
+Sets view to the given extent
 
-map.api.transform.coordinate(coordinate, from, to)
-map.api.transform.extent(extent, from, to)
-map.api.transform.WKT(wkt, from, to) 
+### `map.api.move.toExtent(extent)`
+Move (animated) view to the given extent
+
+### `map.api.move.toPoint(point)`
+Move (animated) view to the point
+
+### `map.api.transform.coordinate(coordinate, from, to)`
+Transform coordinate from one projection to another
+
+### `map.api.transform.extent(extent, from, to)`
+Transform extentfrom one projection to another
+
+### `map.api.transform.WKT(wkt, from, to)`
+Transform wktfrom one projection to another
