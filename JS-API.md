@@ -11,7 +11,8 @@ options is a javascript object can have the following properties:
 * `cssCursor`: Set a css cursor. See https://developer.mozilla.org/en-US/docs/Web/CSS/cursor for possible values. Defaults to `'crosshair'`
 * `cursorRadius`: If set to value > 0, a circle under the mouse pointer is shown. Default to 0.
 * `showCircleRadius`: If set to true a line showing the length of the drawn circle is shown. Defaults to false.
-returns promise with the drawn data or `null` if the interaction has been cancelled.
+
+Returns promise with the drawn data or `null` if the interaction has been cancelled.
 
 example:  
 `map.api.geometry.draw('Point', { srId: 'EPSG:4326' }).then(function (wkt) { console.log(wkt) })`
