@@ -24,7 +24,7 @@ Returns id that can be used to remove the geometry from the map.
 ### `map.api.geometry.hide(id)`
 Removes geometry with id
 
-### `map.api.printToScale.showFrame(extent)
+### `map.api.printToScale.showFrame(extent)`
 show Frame for printing to scale. `extent` should be an array with 4 elements [minx, miny, maxx, maxy].  
 Frame is draggable.
 
