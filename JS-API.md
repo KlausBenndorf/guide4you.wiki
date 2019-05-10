@@ -1,7 +1,7 @@
 ### `map.api.cancelInteractions()`
 cancels current interaction (for example drawing a geometry)
 
-# Geometry API
+## Geometry API
 
 ### `map.api.geometry.draw(type, options)`
 draw geometry on map.  
@@ -26,7 +26,7 @@ Returns id that can be used to remove the geometry from the map.
 ### `map.api.geometry.hide(id)`
 Removes geometry with id
 
-# PrintToScale API
+## PrintToScale API
 
 ### `map.api.printToScale.showFrame(extent)`
 show Frame for printing to scale. `extent` should be an array with 4 elements [minx, miny, maxx, maxy].  
@@ -38,12 +38,12 @@ Return current extent of frame
 ### `map.api.printToScale.hideFrame()`
 Hide frame (alternatively: map.api.cancelInteractions())
 
-# AlkisBuch API (not publicly available)
+## AlkisBuch API (not publicly available)
 
 ### `map.api.alkisBuch.selectByGeometry(wkt)`
 Select a geometry in alkisBuch
 
-# View API
+## View API
 
 ### `map.api.view.getExtent()`
 Returns extent of the current view
@@ -51,7 +51,7 @@ Returns extent of the current view
 ### `map.api.view.fitExtent(extent)`
 Sets view to the given extent
 
-# Move API 
+## Move API 
 
 ### `map.api.move.toExtent(extent)`
 Move (animated) view to the given extent
@@ -59,7 +59,7 @@ Move (animated) view to the given extent
 ### `map.api.move.toPoint(point)`
 Move (animated) view to the point
 
-# Transform API
+## Transform API
 
 ### `map.api.transform.coordinate(coordinate, from, to)`
 Transform coordinate from one projection to another
@@ -70,7 +70,7 @@ Transform extentfrom one projection to another
 ### `map.api.transform.WKT(wkt, from, to)`
 Transform wktfrom one projection to another
 
-# Places API (not publicly available)
+## Places API (not publicly available)
 
 ### `map.api.places.add(point, title, popuptext, options)`
 Add a Place to the map. The point should be given as a wkt by default, but can also be provided as an array if `options.format` is `'array'`.
