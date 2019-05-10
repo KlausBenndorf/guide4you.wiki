@@ -1,6 +1,8 @@
 ### `map.api.cancelInteractions()`
 cancels current interaction (for example drawing a geometry)
 
+# Geometry API
+
 ### `map.api.geometry.draw(type, options)`
 draw geometry on map.  
 type can be `'Point'`, `'LineString'`, `'Polygon'`, `'Circle'` or `'Box'`.  
@@ -17,12 +19,14 @@ Returns promise with the drawn data or `null` if the interaction has been cancel
 example:  
 `map.api.geometry.draw('Point', { srId: 'EPSG:4326' }).then(function (wkt) { console.log(wkt) })`
 
-### `map.api.geometry.show(wkt)`
+### `map.api.geometry.show(wkt, options)`
 Shows a geometry on the map. wkt should be a wkt string.  
 Returns id that can be used to remove the geometry from the map.
 
 ### `map.api.geometry.hide(id)`
 Removes geometry with id
+
+# PrintToScale API
 
 ### `map.api.printToScale.showFrame(extent)`
 show Frame for printing to scale. `extent` should be an array with 4 elements [minx, miny, maxx, maxy].  
@@ -34,8 +38,12 @@ Return current extent of frame
 ### `map.api.printToScale.hideFrame()`
 Hide frame (alternatively: map.api.cancelInteractions())
 
+# AlkisBuch API (not publicly available)
+
 ### `map.api.alkisBuch.selectByGeometry(wkt)`
-Select a geometry in alkisBuch (not available in public guide4you)
+Select a geometry in alkisBuch
+
+# View API
 
 ### `map.api.view.getExtent()`
 Returns extent of the current view
@@ -43,11 +51,15 @@ Returns extent of the current view
 ### `map.api.view.fitExtent(extent)`
 Sets view to the given extent
 
+# Move API 
+
 ### `map.api.move.toExtent(extent)`
 Move (animated) view to the given extent
 
 ### `map.api.move.toPoint(point)`
 Move (animated) view to the point
+
+# Transform API
 
 ### `map.api.transform.coordinate(coordinate, from, to)`
 Transform coordinate from one projection to another
@@ -57,3 +69,17 @@ Transform extentfrom one projection to another
 
 ### `map.api.transform.WKT(wkt, from, to)`
 Transform wktfrom one projection to another
+
+# Places API (not publicly available)
+
+### `map.api.places.add(point, title, popuptext, options)`
+Add a Place to the map. The point should be given as a wkt by default, but can also be provided as an array if `options.format` is `'array'`.
+The title will be shown on mouseover and as the popup title. The popuptext will be shown inside the popup.
+If `options.projection` is set to an EPSG code (i.e. `'EPSG:4326'`) the point will be transformed to the map coordinate system before use.
+The function returns an id for the place.
+
+### `map.api.places.clear()`
+Removes all places.
+
+### `map.api.places.popup(id, options)`
+Shows the popup of the place with the id `id`. Centers the map to the place if `options.center` is not set to `false`.
