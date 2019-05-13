@@ -83,3 +83,6 @@ Removes all places.
 
 ### `map.api.places.popup(id, options)`
 Shows the popup of the place with the id `id`. Centers the map to the place if `options.center` is not set to `false`.
+
+### `map.api.places.extent()`
+Returns the extent of the current places.
