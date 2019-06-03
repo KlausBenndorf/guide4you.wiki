@@ -45,11 +45,25 @@ Select a geometry in alkisBuch
 
 ## View API
 
-### `map.api.view.getExtent()`
+All methods that accept or return a spatial value support an options object parameter that can have a property projection to transform the input or output. The options are optional.
+
+### `map.api.view.getCenter(options)`
+Returns current center of map
+
+### `map.api.view.setCenter(coordinates, options)`
+Sets current center of map
+
+### `map.api.view.getExtent(options)`
 Returns extent of the current view
 
-### `map.api.view.fitExtent(extent)`
+### `map.api.view.fitExtent(extent, options)`
 Sets view to the given extent
+
+### `map.api.view.getZoom()`
+Returns current zoom of map
+
+### `map.api.view.setZoom(zoom)`
+Sets current zoom of map
 
 ## Move API 
 
