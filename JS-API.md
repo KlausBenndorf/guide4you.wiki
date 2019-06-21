@@ -94,7 +94,7 @@ Measures length of line strings or in case of a polygon sums all rings. If `opti
 ### `map.api.measure.area(geom, options)`
 Measures the enclosed area of a polygon.
 
-### `map.api.measure.length(pointA, pointB, options)`
+### `map.api.measure.distance(pointA, pointB, options)`
 Calculates the distance between `pointA` and `pointB`
 
 ## Places API (not publicly available)
