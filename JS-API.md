@@ -84,6 +84,19 @@ Transform extentfrom one projection to another
 ### `map.api.transform.WKT(wkt, from, to)`
 Transform wktfrom one projection to another
 
+## Measure API
+
+Measure lengths and areas of geometries and distances of points. The options object is optional. `options.format` determines the input format. It defaults to `'wkt'` and can be set to `'array'`. All values are in m or m².
+
+### `map.api.measure.length(geom, options)`
+Measures length of line strings or in case of a polygon sums all rings. If `options.format` is set to `'array'` the input is always interpreted as a LineString.
+
+### `map.api.measure.area(geom, options)`
+Measures the enclosed area of a polygon.
+
+### `map.api.measure.length(pointA, pointB, options)`
+Calculates the distance between `pointA` and `pointB`
+
 ## Places API (not publicly available)
 
 ### `map.api.places.add(point, title, popuptext, options)`
